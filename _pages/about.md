@@ -19,15 +19,15 @@ Research interests
 
 Academic background
 ======
-* Ph.D. in Computer Science, Hong Kong University of Science and Technology, 2024–Present
-* B.Eng., Shanghai Jiao Tong University, 2020–2024 (graduated June 2024)
+* Ph.D. in Computer Science, Hong Kong University of Science and Technology, 2024-Present
+* B.Eng., Shanghai Jiao Tong University, 2020-2024 (graduated June 2024)
 * Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
 Research experience
 ======
-* Research Intern, MINIMAX, February 2025 – Present
-* Research Intern, Tencent WXG, June 2024 – September 2024 (advised by Zifei Shan)
-* Research Intern, Shanghai AI Lab, June 2023 – December 2023 (advised by Prof. Yu Cheng)
+* Research Intern, MINIMAX, February 2025 - Present
+* Research Intern, Tencent WXG, June 2024 - September 2024 (advised by Zifei Shan)
+* Research Intern, Shanghai AI Lab, June 2023 - December 2023 (advised by Prof. Yu Cheng)
 
 Publications
 ======
