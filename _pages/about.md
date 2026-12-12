@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+Personal details
+======
 I am Junteng Liu, a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of Science and Technology, supervised by Professor Junxian He. My research focuses on natural language processing and machine learning.
 
 Research interests
@@ -44,7 +46,7 @@ Skills
 * Hallucination in Vision-Language Models (VLM)
 * LLM Truthfulness and Interpretability
 
-Contact
+Contact information
 ======
 * Email: jliugi@connect.ust.hk
 * GitHub: Vicent0205 (https://github.com/Vicent0205)
